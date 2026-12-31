@@ -107,7 +107,7 @@ RegisterNetEvent('qb-jewellery:server:vitrineReward', function(vitrineIndex)
             flags[license] = 1
         end
         if flags[license] >= 3 then
-            exploitBan('Getting flagged many times from exploiting the \"qb-jewellery:server:vitrineReward\" event')
+            exploitBan(src, 'Getting flagged many times from exploiting the \"qb-jewellery:server:vitrineReward\" event')
         else
             DropPlayer(src, 'Exploiting')
         end
